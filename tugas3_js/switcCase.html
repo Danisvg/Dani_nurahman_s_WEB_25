@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var jawab=prompt("pilih!");
+        var hadiah = "";
+        switch(jawab){
+            case "1":hadiah = "tisu"; break;
+            case "2":hadiah = "kopi"; break;
+            case "3":hadiah = "stiker"; break;
+            case "4":hadiah = "uang 50k"; break;
+            default:document.write("allhamdulillah");
+        };
+        if(hadiah === ""){
+            document.write("zoonk");
+        }else{
+            document.write("selamat"+hadiah);
+        }
+    </script>
+</body>
+</html>
